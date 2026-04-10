@@ -1,0 +1,5 @@
+.env
+__pycache__/
+auth_state/
+*.pyc
+sent_log.json
